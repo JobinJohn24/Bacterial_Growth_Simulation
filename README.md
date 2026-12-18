@@ -1,7 +1,6 @@
 # 🧫 Bacterial Growth Simulator
 
-An interactive, browser-based pharmacodynamics simulator modeling bacterial 
-growth and antibiotic suppression using live ODE (RK4) solving.
+An interactive pharmacodynamic time-kill simulator that solves growth kill population via Runge-Kutta (RK4) integration. 
 
 🔗 **Live Demo:** [Launch Simulator](https://jobinjohn24.github.io/Bacterial_Growth_Simulation/)
 
